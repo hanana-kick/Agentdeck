@@ -1,10 +1,7 @@
-2026-12-19T06:29:47.939Z ERROR claude usage request failed 
+2026-12-19T06:40:02.352Z ERROR claude usage request failed 
 Error: HTTP 429
-    at <anonymous> (/Users/hana/sources/Agentdeck/agentdeck/check-persist.ts:23:43)
-    at render (/Users/hana/sources/Agentdeck/agentdeck/src/actions/usage-action.ts:73:36)
-    at /Users/hana/sources/Agentdeck/agentdeck/check-persist.ts:25:23
-2026-12-19T06:29:47.941Z ERROR claude usage request failed 
-Error: HTTP 429
-    at <anonymous> (/Users/hana/sources/Agentdeck/agentdeck/check-persist.ts:23:43)
-    at render (/Users/hana/sources/Agentdeck/agentdeck/src/actions/usage-action.ts:73:36)
-    at /Users/hana/sources/Agentdeck/agentdeck/check-persist.ts:29:22
+    at <anonymous> (/Users/hana/sources/Agentdeck/agentdeck/check-store.ts:11:52)
+    at <anonymous> (/Users/hana/sources/Agentdeck/agentdeck/src/usage/store.ts:89:36)
+    at refresh (/Users/hana/sources/Agentdeck/agentdeck/src/usage/store.ts:99:16)
+    at subscribe (/Users/hana/sources/Agentdeck/agentdeck/src/usage/store.ts:116:7)
+    at /Users/hana/sources/Agentdeck/agentdeck/check-store.ts:13:16

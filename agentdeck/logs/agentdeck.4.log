@@ -1,4 +1,4 @@
-2026-12-19T06:28:40.480Z ERROR failed to persist usage snapshot 
+2026-12-19T06:28:51.607Z ERROR failed to persist usage snapshot 
 Error: Unable to establish a connection with Stream Deck, missing command line arguments: -port, -pluginUUID, -registerEvent, -info
     at getRegistrationParameters (/Users/hana/sources/Agentdeck/agentdeck/node_modules/@elgato/streamdeck/dist/connection.js:128:23)
     at registrationParameters (/Users/hana/sources/Agentdeck/agentdeck/node_modules/@elgato/streamdeck/dist/connection.js:35:55)
