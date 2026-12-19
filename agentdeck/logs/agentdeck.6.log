@@ -1,0 +1,19 @@
+2026-12-19T06:28:03.221Z ERROR failed to persist usage snapshot 
+Error: Unable to establish a connection with Stream Deck, missing command line arguments: -port, -pluginUUID, -registerEvent, -info
+    at getRegistrationParameters (/Users/hana/sources/Agentdeck/agentdeck/node_modules/@elgato/streamdeck/dist/connection.js:128:23)
+    at registrationParameters (/Users/hana/sources/Agentdeck/agentdeck/node_modules/@elgato/streamdeck/dist/connection.js:35:55)
+    at <anonymous> (/Users/hana/sources/Agentdeck/agentdeck/node_modules/@elgato/streamdeck/dist/settings.js:60:26)
+    at new Promise (native:1:11)
+    at getGlobalSettings (/Users/hana/sources/Agentdeck/agentdeck/node_modules/@elgato/streamdeck/dist/settings.js:56:20)
+    at <anonymous> (/Users/hana/sources/Agentdeck/agentdeck/src/actions/usage-action.ts:90:48)
+2026-12-19T06:28:03.225Z ERROR claude usage request failed 
+Error: HTTP 429
+    at <anonymous> (/private/tmp/check-persist.ts:26:43)
+    at render (/Users/hana/sources/Agentdeck/agentdeck/src/actions/usage-action.ts:73:36)
+    at /private/tmp/check-persist.ts:28:23
+2026-12-19T06:28:03.226Z ERROR Process encountered uncaught exception 
+TypeError: undefined is not an object (evaluating 'store.lastSnapshots.k1')
+    at /private/tmp/check-persist.ts:31:8
+2026-12-19T06:28:03.226Z ERROR Process encountered uncaught exception 
+TypeError: undefined is not an object (evaluating 'store.lastSnapshots.k1')
+    at /private/tmp/check-persist.ts:31:8

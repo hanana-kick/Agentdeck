@@ -1,0 +1,5 @@
+2026-12-19T06:41:24.969Z ERROR claude usage request failed 
+Error: HTTP 429
+    at Object.fetchClaudeUsage (/Users/hana/sources/Agentdeck/agentdeck/src/usage/claude.ts:47:26)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async <anonymous> (/Users/hana/sources/Agentdeck/agentdeck/src/usage/store.ts:89:21)
