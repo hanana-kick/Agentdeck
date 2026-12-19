@@ -1,0 +1,64 @@
+{
+	"Name": "Agentdeck",
+	"Version": "0.1.0.0",
+	"Author": "Hananakick",
+	"Actions": [
+		{
+			"Name": "Arc",
+			"UUID": "com.hana.agentdeck.ai-usage",
+			"Icon": "imgs/actions/arc/icon",
+			"Tooltip": "Shows remaining limits as concentric arcs with reset markers for Codex, Claude, or Antigravity.",
+			"PropertyInspectorPath": "ui/ai-usage.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/arc/key",
+					"TitleAlignment": "top"
+				}
+			]
+		},
+		{
+			"Name": "Text",
+			"UUID": "com.hana.agentdeck.text",
+			"Icon": "imgs/actions/text/icon",
+			"Tooltip": "Shows remaining 5-hour and weekly limits, and the time to the next reset.",
+			"PropertyInspectorPath": "ui/ai-usage.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/text/key",
+					"TitleAlignment": "middle",
+					"FontSize": 11,
+					"ShowTitle": true
+				}
+			]
+		}
+	],
+	"Category": "Agentdeck",
+	"CategoryIcon": "imgs/plugin/category-icon",
+	"CodePath": "bin/plugin.js",
+	"Description": "Shows Codex, Claude, and Antigravity usage limits on your Stream Deck as arcs or text.",
+	"Icon": "imgs/plugin/marketplace",
+	"SDKVersion": 3,
+	"Software": {
+		"MinimumVersion": "7.1"
+	},
+	"OS": [
+		{
+			"Platform": "mac",
+			"MinimumVersion": "12"
+		},
+		{
+			"Platform": "windows",
+			"MinimumVersion": "10"
+		}
+	],
+	"Nodejs": {
+		"Version": "24"
+	},
+	"UUID": "com.hana.agentdeck"
+}
